@@ -1,4 +1,5 @@
 {
     "Routes": true,
-    "Reports": true
+    "Reports": true,
+    "Weather": true
 }

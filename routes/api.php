@@ -19,3 +19,7 @@ if (Module::isEnabled('Routes')) {
 if (Module::isEnabled('Reports')) {
     require base_path('Modules/Reports/routes/api.php');
 }
+
+if (Module::isEnabled('Weather')) {
+    require base_path('Modules/Weather/routes/api.php');
+}
